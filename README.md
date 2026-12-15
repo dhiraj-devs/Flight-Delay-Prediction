@@ -89,10 +89,3 @@ The project successfully predicts flight delays by comparing multiple machine le
 - Deep Learning implementation
 - Interactive dashboard for visualization
 
----
-
-## 👨‍💻 Author
-
-**Samir Ansari**  
-**M.Sc. Data Science**  
-Machine Learning | Data Science | Python Developer# Month-5-The-Skybrisk-Internship
